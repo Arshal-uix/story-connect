@@ -1,0 +1,3 @@
+Uncut Sans, Copyright 2021 Kasper Nordkvist.
+Licensed under the SIL Open Font License, Version 1.1: https://scripts.sil.org/OFL
+This copy is subset to Latin characters and the upright weight axis.
